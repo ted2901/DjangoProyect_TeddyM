@@ -1,0 +1,20 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Bases de datos locles
+db.sqlite3
+
+# Compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configuración de entornos de desarrollo / IDEs
+.vscode/
+.idea/
+
+# Windows / MacOS
+.DS_Store
+Thumbs.db
